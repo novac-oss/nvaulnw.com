@@ -1,3 +1,5 @@
 facebook.com, 1114982801513349, DIRECT, c3e20eee3f780d68
 facebook.com, 2510491506021135, DIRECT, c3e20eee3f780d68
 facebook.com, 29278061875123650, DIRECT, c3e20eee3f780d68
+vungle.com, 6b2e0eb91d456b513cf1e65a, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2e0eb91d456b513cf1e65a, DIRECT, c107d686becd2d77
